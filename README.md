@@ -1,6 +1,6 @@
 # NewJeans
 ## About
-We are Grade 9 students working together on a Computer Science activity.
+This repository is for our branching and merge conflict activity.
 
 ## Members
 
