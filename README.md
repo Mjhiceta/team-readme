@@ -10,3 +10,9 @@ This repository is for our branching and merge conflict activity.
 
 ## Contact
 Ask us questions through the Issue Tab
+
+## Learning Goals
+
+- Learn how to use **GitHub** and its features.
+- Understand how branching and merging work.
+- Learn how to identify and resolve merge conflicts. 
