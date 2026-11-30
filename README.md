@@ -1,8 +1,6 @@
 # NewJeans
 ## About
-This repository is for our branching and merge conflict activity.
-## Members
-
+We are taking Computer Science 3 under Section Potassium, taught by Sir Kyle.
 |            Name           |   Role    |   GitHub Username   |
 |---------------------------|-----------|---------------------|
 | Martha Julianne A. Hiceta | Student A |     [@Mjhiceta]     |
@@ -16,3 +14,4 @@ Ask us questions through the Issue Tab
 - Learn how to use **GitHub** and its features.
 - Understand how branching and merging work.
 - Learn how to identify and resolve merge conflicts. 
+:
