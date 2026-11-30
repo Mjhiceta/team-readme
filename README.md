@@ -17,5 +17,11 @@ Ask us questions through the Issue Tab
 
 - Learn how to use **GitHub** and its features.
 - Understand how branching and merging work.
-- Learn how to identify and resolve merge conflicts. 
-:
+- Learn how to identify and resolve merge conflicts.
+- ## Meeting Schedule
+
+| Day | Time |
+|---|---|
+| Monday | 3:00 PM |
+| Wednesday | 3:00 PM |
+| Friday | 3:00 PM |
