@@ -9,6 +9,12 @@ We are taking Computer Science 3 under Section Potassium, taught by Sir Kyle.
 | Martha Julianne A. Hiceta | Student A |     [@Mjhiceta]     |
 | Qllian Zane F. Dacalos    | Student B |   [@Qissocutelike]  |
 
+
+## Tools We Use
+- GitHub
+- Visual Studio Code
+- Markdown
+
 ## Contact
 Ask us questions through the Issue Tab
 
