@@ -1,7 +1,6 @@
 # NewJeans
 ## About
-This repository is for our branching and merge conflict activity.
-
+We are taking Computer Science 3 under Section Potassium, taught by Sir Kyle.
 ## Members
 
 |            Name           |   Role    |   GitHub Username   |
