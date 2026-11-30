@@ -1,9 +1,10 @@
 # NewJeans
 ## About
+We are taking Computer Science 3 under Section Potassium, taught by Sir Kyle.
 We are Grade 9 students working together on a Computer Science activity.
 We are taking Computer Science 3 under Section Potassium, taught by Sir Kyle.
-## Members
 
+## Members
 |            Name           |   Role    |   GitHub Username   |
 |---------------------------|-----------|---------------------|
 | Martha Julianne A. Hiceta | Student A |     [@Mjhiceta]     |
@@ -17,3 +18,4 @@ Ask us questions through the Issue Tab
 - Learn how to use **GitHub** and its features.
 - Understand how branching and merging work.
 - Learn how to identify and resolve merge conflicts. 
+:
