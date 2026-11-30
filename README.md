@@ -1,7 +1,7 @@
 # NewJeans
 ## About
 We are Grade 9 students working together on a Computer Science activity.
-
+We are taking Computer Science 3 under Section Potassium, taught by Sir Kyle.
 ## Members
 
 |            Name           |   Role    |   GitHub Username   |
